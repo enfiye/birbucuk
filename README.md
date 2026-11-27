@@ -1,6 +1,6 @@
 # birbuçuk
 
-Politik ekoloji, çevre adaleti ve disiplinlerarası buluşmalar üzerine bir kolektif platform. ~2016'dan bu yana İstanbul'da sanatçıları, akademisyenleri ve aktivistleri bir araya getiriyor.
+Politik ekoloji, çevre adaleti ve disiplinler arası buluşmalar üzerine bir kolektif platform. ~2016'dan bu yana İstanbul'da sanatçıları, akademisyenleri ve aktivistleri bir araya getiriyor.
 
 **https://birbucuk.net**
 
@@ -26,7 +26,7 @@ site/
   CNAME               — birbucuk.net
   index.html          — Türkçe sayfa, kök adreste (tr/index.html'den üretilir)
   style.css
-  tr/ ku/ hy/ ar/ fa/ hi/ ru/ el/ it/ es/ pt/ fr/ de/ en/
+  tr/ ar/ ru/ el/ it/ es/ pt/ fr/ de/ en/
     index.html        — Dil arşivi
     *.html            — Oturum sayfaları (15 per language)
     pdf/              — PDF'ler (15 per language)
