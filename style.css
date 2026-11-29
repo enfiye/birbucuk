@@ -15,6 +15,8 @@ nav { border-top: 1.5px solid var(--black); border-bottom: 1px solid var(--rule)
 nav ul { list-style: none; display: flex; gap: 2.5rem; align-items: center; }
 nav a { text-decoration: none; color: var(--black); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; transition: color 0.15s; }
 nav a:hover { color: var(--red); }
+nav a .gloss { font-weight: 400; letter-spacing: 0.04em; text-transform: none; color: var(--grey); }
+nav a:hover .gloss { color: var(--red); }
 nav .lang-switch { margin-left: auto; display: flex; gap: 0.75rem; }
 nav .lang-switch a { font-size: 0.65rem; padding: 0.2rem 0.4rem; border: 1px solid var(--rule); color: var(--grey); }
 nav .lang-switch a.active, nav .lang-switch a:hover { border-color: var(--red); color: var(--red); }
